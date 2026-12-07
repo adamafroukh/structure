@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #2b3a4a;
+    font-family: 'Inter', system_ui, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Blueprint-style UI cards */
+.blueprint-card {
+    background-color: rgba(43, 58, 74, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+.blueprint-button {
+    transition: all 0.15s ease;
+}
+
+.blueprint-button:hover {
+    transform: translateY(-1px);
+}
+
+.blueprint-button:active {
+    transform: translateY(0);
+}
+
+/* Clean structural score */
+#hud-score {
+    font-family: 'Inter', system_ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+/* Subtle floating text */
+.floating-text {
+    font-family: 'Inter', system_ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
